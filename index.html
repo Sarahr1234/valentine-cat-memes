@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Be My Valentine?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card" aria-label="Valentine question">
+        <header class="header">
+          <div class="badge" aria-hidden="true">💌</div>
+          <h1 class="title">Will you be my Valentine?</h1>
+          <p class="subtitle">Choose wisely… there are cats involved.</p>
+        </header>
+
+        <div class="media" role="status" aria-live="polite">
+          <iframe
+            id="memeFrame"
+            class="meme"
+            title="A cute cat meme"
+            src="https://tenor.com/embed/26055001"
+            frameborder="0"
+            loading="eager"
+            style="display: none"
+          ></iframe>
+          <img
+            id="memeImg"
+            class="meme"
+            alt="A cute cat meme"
+            src="https://cataas.com/cat/gif?type=square&width=520&height=520"
+            loading="eager"
+          />
+          <p id="memeText" class="memeText">So… what's your answer? 😼</p>
+          <a id="memeOpen" class="openLink" href="#" target="_blank" rel="noreferrer" style="display: none">Open meme</a>
+        </div>
+
+        <div class="actions" aria-label="Response buttons">
+          <button id="yesBtn" class="btn btnYes" type="button">Yes</button>
+          <button id="noBtn" class="btn btnNo" type="button">No</button>
+        </div>
+
+        <footer class="footer">
+          <button id="resetBtn" class="linkBtn" type="button">Reset</button>
+        </footer>
+      </section>
+
+      <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
